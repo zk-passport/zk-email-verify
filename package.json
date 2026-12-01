@@ -15,7 +15,10 @@
   },
   "resolutions": {
     "@ethersproject/providers/ws": "^8.21.0",
+    "brace-expansion@^5.0.12": "5.1.0",
     "cookie": "^0.7.2",
+    "glob@^10.2.2": "14.0.6",
+    "minimatch@^11.0.5": "11.0.9",
     "minimatch@^9.0.4": "11.0.9",
     "node-gyp": "^11.5.0",
     "tmp": "^0.2.7",
