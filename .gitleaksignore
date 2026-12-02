@@ -1,0 +1,9 @@
+# gitleaks ignore list: fingerprints (commit:file:rule:line) of findings the secret scan skips.
+# Every entry was reviewed on 2026-12-02: false positives, test fixtures and one revoked key only; live secrets are never listed here.
+# A new finding is not covered by this file; triage it before adding a line.
+
+# test fixture or sample: Foundry/Anvil default key in .env.example (src/contracts/.env.example)
+a6b50d3f455f8230a7f360a723490c3df7954d4c:src/contracts/.env.example:generic-api-key:5
+
+# Infura API key from upstream zkemail (2023), revoked on 2026-12-02
+561118eacd105c1725dab6d752943a5c20d426d4:src/index.jsx:generic-api-key:18
